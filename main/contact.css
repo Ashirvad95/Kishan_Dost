@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #0aee43;
+    color: #0cec39;
+}
+
+#section-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    background: linear-gradient(135deg, #89cff0, #f0f4c3);
+}
+
+.box-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 900px;
+    background: #fff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.info-wrap {
+    flex: 1 1 40%;
+    background: #55ef79;
+    color: #fff;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.info-title {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.info-sub-title {
+    font-size: 16px;
+    margin: 10px 0 20px;
+    line-height: 1.5;
+}
+
+.info-details li {
+    display: flex;
+    align-items: center;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.info-details i {
+    margin-right: 10px;
+    color: #ffdd67;
+}
+
+.info-details a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.social-icons {
+    display: flex;
+    margin-top: 20px;
+}
+
+.social-icons li {
+    margin-right: 10px;
+}
+
+.social-icons a {
+    color: #fff;
+    font-size: 18px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #ffdd67;
+}
+
+.form-wrap {
+    flex: 1 1 60%;
+    padding: 30px;
+    background: #f7f8fa;
+}
+
+.form-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.form-fields .form-group {
+    margin-bottom: 15px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    background: #fff;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #15f22f;
+    box-shadow: 0 0 5px rgba(2, 117, 216, 0.5);
+}
+
+textarea {
+    min-height: 100px;
+    resize: none;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 12px;
+    background: #2770af;
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition:background 0.3s;
+}
+
+.submit-button:hover {
+    background: #025aa5;
+}

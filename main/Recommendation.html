@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kishan-Dost Crop Recommendation System</title>
+    <link rel="stylesheet" href="Recommendation.css">
+    <script type="module" src="Recommendation.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="form-container">
+            <h1>Kishan-Dost Crop Recommendation System</h1>
+            <h1>किसान-दोस्त फसल सिफारिश प्रणाली</h1>
+            
+            <form id="cropForm">
+                <label for="state">Select State:</label>
+                <label for="state">राज्य चुनें:</label>
+                <select id="state" name="state" required>
+                    <option value="" disabled selected>Choose state / राज्य चुनें</option>
+                    <!-- State options will be populated dynamically -->
+                </select>
+                <hr>
+                <label for="district">Select District:</label>
+                <label for="district">जिला चुनें:</label>
+                <select id="district" name="district" required disabled>
+                    <option value="" disabled selected>Choose district / जिला चुनें</option>
+                    <!-- District options will be populated based on the selected state -->
+                </select>
+                <hr>
+                <label for="soilType">Select Soil Type:</label>
+                <label for="soilType">मिट्टी का प्रकार चुनें:</label>
+                <select id="soilType" name="soilType" required>
+                    <option value="" disabled selected>Choose soil type / मिट्टी का प्रकार चुनें</option>
+                    <option value="sandy">Sandy / रेतीली</option>
+                    <option value="loamy">Loamy / बलुई</option>
+                    <option value="clayey">Clayey / चिकनी</option>
+                    <option value="silty">Silty / सिलटी</option>
+                </select>
+                <hr>
+                <label for="climate">Select Climate Type:</label>
+                <label for="climate">जलवायु प्रकार चुनें:</label>
+                <select id="climate" name="climate" required>
+                    <option value="" disabled selected>Choose climate type / जलवायु प्रकार चुनें</option>
+                    <option value="tropical">Tropical / उष्णकटिबंधीय</option>
+                    <option value="temperate">Temperate / समशीतोष्ण</option>
+                    <option value="arid">Arid / शुष्क</option>
+                    <option value="semi-arid">Semi-Arid / अर्ध-शुष्क</option>
+                </select>
+                hr
+                <label for="month">Select Month:</label>
+                <label for="month">महीना चुनें:</label>
+                <select id="month" name="month" required>
+                    <option value="" disabled selected>Choose month / महीना चुनें</option>
+                    <option value="January">January / जनवरी</option>
+                    <option value="February">February / फरवरी</option>
+                    <option value="March">March / मार्च</option>
+                    <option value="April">April / अप्रैल</option>
+                    <option value="May">May / मई</option>
+                    <option value="June">June / जून</option>
+                    <option value="July">July / जुलाई</option>
+                    <option value="August">August / अगस्त</option>
+                    <option value="September">September / सितंबर</option>
+                    <option value="October">October / अक्टूबर</option>
+                    <option value="November">November / नवम्बर</option>
+                    <option value="December">December / दिसम्बर</option>
+                </select>
+                <hr>
+                <button type="submit">Get Recommendations / सिफारिश प्राप्त करें</button>
+            </form>
+        </div>
+
+        <div id="result" class="result-container"></div>
+    </div>
+</body>
+</html>
